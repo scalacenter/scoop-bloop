@@ -1,7 +1,7 @@
 {
-  "version": "2.1.3",
-  "url": "https://github.com/scalacenter/bloop/releases/download/v2.1.3/bloop-coursier.json",
-  "hash": "sha256:45d2bf9e1004e8ab5013083af19716335d99a5124512ca913e0ab5781b98186d",
+  "version": "2.1.4",
+  "url": "https://github.com/scalacenter/bloop/releases/download/v2.1.4/bloop-coursier.json",
+  "hash": "sha256:8889ef5208137cf9cdaa9b8db26cd4059e11199f89083985036848978a613dfc",
   "depends": "coursier",
   "bin": "bloop.bat",
   "env_add_path": "$dir",
